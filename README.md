@@ -1,39 +1,32 @@
-# STARK TECH Website Starter
+# STARK TECH DYNAMICS — Official Website
 
-Premium cinematic black and metallic-gold static website for STARK TECH — “SOLUTIONS BEYOND IMAGINATION”.
+Premium, responsive static website for STARK TECH DYNAMICS — **SOLUTIONS BEYOND IMAGINATION**.
 
-## Pages
-- `index.html` — homepage
-- `capabilities.html` — services
-- `projects.html` — portfolio and project status placeholders
-- `rnd-process.html` — development process
-- `about.html` — company profile
+## Site structure
+- `index.html` — company overview, capabilities, approach and collaboration pathways
+- `capabilities.html` — engineering services
+- `projects.html` — selected portfolio and project gallery
+- `rnd-process.html` — design-thinking and engineering development process
+- `about.html` — founder profile, documented milestones and company vision
 - `contact.html` — project enquiry form
+- `launch.html` — optional standalone cinematic launch experience; not linked from the normal visitor navigation
 
-## Before launch
-1. Replace image placeholders with real, approved STARK TECH workshop and project photos.
-2. Confirm project descriptions, status and permissions to publish client/project details.
-3. Replace `REPLACE_WITH_OFFICIAL_EMAIL` in `contact.html` with the correct business email.
-4. Add actual contact/location details.
-5. The enquiry form opens a prefilled email draft; it does not send/store submissions by itself. For a production form, connect a form service or Cloudflare Worker endpoint and test it.
-6. Add a privacy notice that matches how you actually handle enquiry data.
-7. Check every link and test desktop/mobile layouts before launch.
+## Assets and code
+- `assets/styles.css` — shared responsive styles
+- `assets/motion.js` — navigation and progressive reveal behaviour
+- `assets/` — approved company and project imagery
 
-## Preview locally
-Open `index.html` in a browser, or run `python -m http.server 8080` from this directory.
+## Search visibility
+- `sitemap.xml` lists the six public-facing pages.
+- `robots.txt` allows normal crawling and excludes the optional launch module.
+- Each public page has a page-specific title, description, canonical URL and social metadata.
+- The homepage includes Organization structured data using the published company contact details.
 
-## Cloudflare Pages deployment
-1. Put these files in a Git repository.
-2. In Cloudflare, create a Pages project connected to that repository.
-3. For this static site, use no build command and set the output directory to the repository root (`/` or `.` depending on dashboard).
-4. Deploy and test the `pages.dev` URL.
-5. Connect a custom domain later from the Pages project settings. Domain registration usually costs extra.
+## Enquiry form and privacy
+The contact form posts to the configured Google Apps Script endpoint. Confirm the spreadsheet access, notification delivery, retention practices and consent wording before collecting live enquiries. Publish a privacy notice that accurately describes the data collected, purpose, storage, access, retention and contact route. Do not claim privacy or security controls that have not been implemented and reviewed.
 
-No certifications, client endorsements, project results or performance claims have been invented. Confirm all claims before launch.
+## Deployment
+The repository is configured as a static site. Confirm the Cloudflare project’s production branch and build settings in the Cloudflare dashboard. For a root-served static site, the output directory should point to the repository root and no build command is required. A GitHub commit alone does not prove that production deployment completed; verify the latest deployment and test the live URL.
 
-
-## Official logo integration
-The supplied logo is displayed in the homepage hero as `assets/stark-tech-logo.jpg`. A cropped emblem `assets/stark-tech-icon.jpg` appears in the navigation. Stylesheet paths use `assets/styles.css` consistently.
-
-
-Cinematic homepage revision: removed the large visiting-card image from the hero and replaced it with native HTML/CSS engineering artwork, a dark technical grid, gold accents and responsive layout. Stylesheet is in assets/styles.css; preserve folder structure when uploading.
+## Publishing discipline
+Only publish verified project descriptions, milestones, certifications, client references, performance data and partnerships. Keep NDA-restricted project material confidential. A prototype should not be described as certified or production-ready unless that status is documented.
