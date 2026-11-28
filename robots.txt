@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /launch
+Disallow: /launch.html
 Sitemap: https://stark-tech.pk3285004.workers.dev/sitemap.xml
