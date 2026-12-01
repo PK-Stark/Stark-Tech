@@ -343,33 +343,8 @@
  .launch.opening .art-right{transform:translateX(37vw)!important}
 }
 
-</style>
-</head>
-<body>
-<main class="launch" id="launch">
-<div class="stars"></div>
-<div class="topline"><span><b>STARK TECH</b> / SYSTEMS ACCESS</span><span>13 · 11 · 2026</span></div>
-<div class="hangar">
-<div class="portal"><div class="reference-door-art" aria-hidden="true"><div class="door-interior"></div><div class="art-panel art-left"><div class="hydraulic door-piston piston-upper"><span class="cylinder"></span><span class="rod"></span><span class="mount"></span></div><div class="hydraulic door-piston piston-lower"><span class="cylinder"></span><span class="rod"></span><span class="mount"></span></div><div class="steam door-steam steam-upper"></div><div class="steam door-steam steam-lower"></div></div><div class="art-panel art-right"><div class="hydraulic door-piston piston-upper"><span class="cylinder"></span><span class="rod"></span><span class="mount"></span></div><div class="hydraulic door-piston piston-lower"><span class="cylinder"></span><span class="rod"></span><span class="mount"></span></div><div class="steam door-steam steam-upper"></div><div class="steam door-steam steam-lower"></div></div></div>
-<div class="inner-light"></div><div class="side-glow left"></div><div class="side-glow right"></div><div class="hangar-light l"></div><div class="hangar-light r"></div>
-<div class="hydraulic piston-left"><span class="cylinder"></span><span class="rod"></span><span class="mount"></span></div><div class="hydraulic piston-right"><span class="cylinder"></span><span class="rod"></span><span class="mount"></span></div><div class="hydraulic piston-left lower"><span class="cylinder"></span><span class="rod"></span><span class="mount"></span></div><div class="hydraulic piston-right lower"><span class="cylinder"></span><span class="rod"></span><span class="mount"></span></div><div class="steam steam-a"></div><div class="steam steam-b"></div><div class="steam steam-c"></div><div class="steam steam-d"></div><div class="vent vent-left"></div><div class="vent vent-right"></div><div class="brand-reveal"><img src="assets/stark-tech-emblem.png.png" alt="STARK TECH official emblem"><h1>STARK TECH</h1><p>SOLUTIONS BEYOND IMAGINATION</p></div>
-<div class="door left"><div class="armor"></div><div class="rib"></div><div class="panel-lines"></div><div class="door-mark"><strong>STARK TECH</strong>SECURE ACCESS<span>MODULE TG300</span></div><div class="hazard"></div><i class="bolt a"></i><i class="bolt b"></i><i class="bolt c"></i><i class="bolt d"></i></div>
-<div class="door right"><div class="armor"></div><div class="rib"></div><div class="panel-lines"></div><div class="door-mark"><strong>STARK TECH</strong>SECURE ACCESS<span>MODULE TG300</span></div><div class="hazard"></div><i class="bolt a"></i><i class="bolt b"></i></div>
-<div class="lockbar l"></div><div class="lockbar r"></div><div class="lock-core" aria-label="Rotating mechanical gear lock"><span class="gear-wheel">⚙</span><span class="gear-wheel small">⚙</span></div>
-</div>
-</div>
-<div class="caption">SECURE ENGINEERING FACILITY · ACCESS SEQUENCE READY</div>
-<div class="status" id="status">SYSTEM STATUS: STANDBY</div>
-<button class="action" id="launchButton">INITIATE LAUNCH</button>
-<a class="skip" href="index.html">SKIP INTRO ↗</a>
-<div class="site-frame"><iframe title="STARK TECH website" src="index.html"></iframe></div>
-</main>
-<script>
-const stage=document.getElementById('launch'),button=document.getElementById('launchButton'),status=document.getElementById('status');
-button.addEventListener('click',()=>{if(stage.classList.contains('prep')||stage.classList.contains('opening'))return;button.disabled=true;button.textContent='AUTHORIZING';status.textContent='SYSTEM STATUS: AUTHORIZATION ACCEPTED';stage.classList.add('prep');setTimeout(()=>{status.textContent='HYDRAULIC PRESSURE: BUILDING';},450);setTimeout(()=>{status.textContent='SEAL PURGE: VENTING';},1250);setTimeout(()=>{status.textContent='MECHANICAL LOCKS: RETRACTED';stage.classList.add('opening');},2450);setTimeout(()=>{status.textContent='SYSTEM STATUS: FACILITY OPEN';},5300);setTimeout(()=>{stage.classList.add('entered');status.textContent='STARK TECH // ONLINE';},6900);});
-</script>
-</body>
-</html>
+
+
 /* RECESSED DOOR MECHANISM — final geometry override
    The hangar artwork stays fixed. The original door pixels are masked, then
    two accurately cropped leaves move behind fixed foreground jambs. */
@@ -412,3 +387,30 @@ button.addEventListener('click',()=>{if(stage.classList.contains('prep')||stage.
  .launch.opening .art-left{transform:translateX(-42vw)!important}
  .launch.opening .art-right{transform:translateX(42vw)!important}
 }
+</style>
+</head>
+<body>
+<main class="launch" id="launch">
+<div class="stars"></div>
+<div class="topline"><span><b>STARK TECH</b> / SYSTEMS ACCESS</span><span>13 · 11 · 2026</span></div>
+<div class="hangar">
+<div class="portal"><div class="reference-door-art" aria-hidden="true"><div class="door-interior"></div><div class="art-panel art-left"><div class="hydraulic door-piston piston-upper"><span class="cylinder"></span><span class="rod"></span><span class="mount"></span></div><div class="hydraulic door-piston piston-lower"><span class="cylinder"></span><span class="rod"></span><span class="mount"></span></div><div class="steam door-steam steam-upper"></div><div class="steam door-steam steam-lower"></div></div><div class="art-panel art-right"><div class="hydraulic door-piston piston-upper"><span class="cylinder"></span><span class="rod"></span><span class="mount"></span></div><div class="hydraulic door-piston piston-lower"><span class="cylinder"></span><span class="rod"></span><span class="mount"></span></div><div class="steam door-steam steam-upper"></div><div class="steam door-steam steam-lower"></div></div></div>
+<div class="inner-light"></div><div class="side-glow left"></div><div class="side-glow right"></div><div class="hangar-light l"></div><div class="hangar-light r"></div>
+<div class="hydraulic piston-left"><span class="cylinder"></span><span class="rod"></span><span class="mount"></span></div><div class="hydraulic piston-right"><span class="cylinder"></span><span class="rod"></span><span class="mount"></span></div><div class="hydraulic piston-left lower"><span class="cylinder"></span><span class="rod"></span><span class="mount"></span></div><div class="hydraulic piston-right lower"><span class="cylinder"></span><span class="rod"></span><span class="mount"></span></div><div class="steam steam-a"></div><div class="steam steam-b"></div><div class="steam steam-c"></div><div class="steam steam-d"></div><div class="vent vent-left"></div><div class="vent vent-right"></div><div class="brand-reveal"><img src="assets/stark-tech-emblem.png.png" alt="STARK TECH official emblem"><h1>STARK TECH</h1><p>SOLUTIONS BEYOND IMAGINATION</p></div>
+<div class="door left"><div class="armor"></div><div class="rib"></div><div class="panel-lines"></div><div class="door-mark"><strong>STARK TECH</strong>SECURE ACCESS<span>MODULE TG300</span></div><div class="hazard"></div><i class="bolt a"></i><i class="bolt b"></i><i class="bolt c"></i><i class="bolt d"></i></div>
+<div class="door right"><div class="armor"></div><div class="rib"></div><div class="panel-lines"></div><div class="door-mark"><strong>STARK TECH</strong>SECURE ACCESS<span>MODULE TG300</span></div><div class="hazard"></div><i class="bolt a"></i><i class="bolt b"></i></div>
+<div class="lockbar l"></div><div class="lockbar r"></div><div class="lock-core" aria-label="Rotating mechanical gear lock"><span class="gear-wheel">⚙</span><span class="gear-wheel small">⚙</span></div>
+</div>
+</div>
+<div class="caption">SECURE ENGINEERING FACILITY · ACCESS SEQUENCE READY</div>
+<div class="status" id="status">SYSTEM STATUS: STANDBY</div>
+<button class="action" id="launchButton">INITIATE LAUNCH</button>
+<a class="skip" href="index.html">SKIP INTRO ↗</a>
+<div class="site-frame"><iframe title="STARK TECH website" src="index.html"></iframe></div>
+</main>
+<script>
+const stage=document.getElementById('launch'),button=document.getElementById('launchButton'),status=document.getElementById('status');
+button.addEventListener('click',()=>{if(stage.classList.contains('prep')||stage.classList.contains('opening'))return;button.disabled=true;button.textContent='AUTHORIZING';status.textContent='SYSTEM STATUS: AUTHORIZATION ACCEPTED';stage.classList.add('prep');setTimeout(()=>{status.textContent='HYDRAULIC PRESSURE: BUILDING';},450);setTimeout(()=>{status.textContent='SEAL PURGE: VENTING';},1250);setTimeout(()=>{status.textContent='MECHANICAL LOCKS: RETRACTED';stage.classList.add('opening');},2450);setTimeout(()=>{status.textContent='SYSTEM STATUS: FACILITY OPEN';},5300);setTimeout(()=>{stage.classList.add('entered');status.textContent='STARK TECH // ONLINE';},6900);});
+</script>
+</body>
+</html>
